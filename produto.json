@@ -1,0 +1,7 @@
+{
+  "nome": "Tribo Craft Anything",
+  "versao": "0.7.0",
+  "categoria": "Desenvolvimento",
+  "descricao": "Explore e construa softwares interativos em WebAssembly (Canvas), integrado ao Saci.",
+  "licenca": "MIT OR Apache-2.0"
+}
